@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvTituloDialogo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:text="Datos del piso"
+        android:textColor="@color/colorPrimario"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etBarrioCiudad"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_input"
+        android:hint="Barrio y ciudad (ej. Lavapiés, Madrid)"
+        android:inputType="textCapSentences"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/textoPrincipal"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etPrecio"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_input"
+        android:hint="Precio (ej. 285.000 €)"
+        android:inputType="text"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/textoPrincipal"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etM2"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_input"
+        android:hint="Superficie (ej. 45 m²)"
+        android:inputType="text"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/textoPrincipal"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etPlanta"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_input"
+        android:hint="Planta (ej. 3º Exterior sin ascensor)"
+        android:inputType="textCapSentences"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/textoPrincipal"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etUrlImagen"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input"
+        android:hint="URL de la imagen (opcional)"
+        android:inputType="textUri"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/textoPrincipal"
+        android:textSize="14sp" />
+
+</LinearLayout>

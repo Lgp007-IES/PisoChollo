@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="fondoApp">#F4F8FB</color>
+    <color name="colorPrimario">#00A896</color>  <!-- Turquesa vivo -->
+    <color name="colorAcento">#FF7A59</color>    <!-- Coral alegre -->
+    <color name="colorTarjeta">#FFFFFF</color>
+    <color name="colorInputFondo">#FFFFFF</color>
+    <color name="colorInputBorde">#D6E2EA</color>
+    <color name="textoPrincipal">#1E293B</color>  <!-- Gris pizarra oscuro -->
+    <color name="textoSecundario">#64748B</color> <!-- Gris medio -->
+</resources>
